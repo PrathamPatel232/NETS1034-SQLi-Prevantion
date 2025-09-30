@@ -20,21 +20,21 @@
                  style="width:84px; height:84px; border-radius:50%; object-fit:cover; border:2px solid #fff; box-shadow:0 0 0 1px #ccc;">
         </div>
 
-        <form action="<%=request.getContextPath()%>/StudentServlet" method="post" style="text-align:left;">
+        <form action="<%=request.getContextPath()%>/SignupServlet" method="post" style="text-align:left;">
             <label style="display:block; margin-bottom:6px;">User ID</label>
-            <input type="text" name="userId" pattern="[0-9]{5,12}" required
+            <input type="text" name="userId" value="12345" required
                    style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; margin-bottom:12px;">
 
             <label style="display:block; margin-bottom:6px;">Password</label>
-            <input type="password" name="password" pattern="^[a-zA-Z0-9$%&*]{7,12}$" required
+            <input type="text" name="password" value="test123*" required
                    style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; margin-bottom:12px;">
 
             <label style="display:block; margin-bottom:6px;">Name</label>
-            <input type="text" name="name" pattern="[a-zA-Z ]+" maxlength="20" required
+            <input type="text" name="name" value="John Doe" required
                    style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; margin-bottom:12px;">
 
             <label style="display:block; margin-bottom:6px;">Address</label>
-            <input type="text" name="address"
+            <input type="text" name="address" value="123 Main Street"
                    style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; margin-bottom:12px;">
 
             <label style="display:block; margin-bottom:6px;">Country</label>
@@ -42,34 +42,34 @@
                     style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; margin-bottom:12px; background:#fff;">
                 <option value="">Please select a country</option>
                 <option value="US">United States</option>
-                <option value="Canada">Canada</option>
+                <option value="Canada" selected>Canada</option>
                 <option value="Germany">Germany</option>
-                <option value="India">India<option>
+                <option value="India">India</option>
             </select>
 
             <label style="display:block; margin-bottom:6px;">ZIP Code</label>
-            <input type="text" name="zipCode" pattern="[0-9]{5}" maxlength="5" required
+            <input type="text" name="zipCode" value="12345" required
                    style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; margin-bottom:12px;">
 
             <label style="display:block; margin-bottom:6px;">Email</label>
-            <input type="email" name="email" required
+            <input type="text" name="email" value="john.doe@example.com" required
                    style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; margin-bottom:12px;">
 
             <div style="margin-bottom:12px;">
                 <div style="margin-bottom:6px;">Sex</div>
-                <label style="margin-right:10px;"><input type="radio" name="sex" value="Male" required> Male</label>
+                <label style="margin-right:10px;"><input type="radio" name="sex" value="Male" checked required> Male</label>
                 <label><input type="radio" name="sex" value="Female" required> Female</label>
             </div>
 
             <div style="margin-bottom:12px;">
                 <div style="margin-bottom:6px;">Language</div>
-                <label style="margin-right:10px;"><input type="checkbox" name="language" value="English" required> English</label>
+                <label style="margin-right:10px;"><input type="checkbox" name="language" value="English" checked required> English</label>
                 <label><input type="checkbox" name="language" value="Hindi"> Hindi</label>
             </div>
 
             <label style="display:block; margin-bottom:6px;">About</label>
             <textarea name="about" rows="5" cols="30" placeholder="Tell us about yourself..."
-                      style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; resize:vertical; margin-bottom:16px;"></textarea>
+                      style="width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; resize:vertical; margin-bottom:16px;">I am a student learning web security and SQL injection prevention.</textarea>
 
             <div>
 			    <input type="submit" value="Submit"
