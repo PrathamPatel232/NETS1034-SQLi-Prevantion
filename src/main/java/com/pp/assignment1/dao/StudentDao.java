@@ -43,10 +43,8 @@ public class StudentDao {
             String hashedUserId = hashWithMD5(student.getUserId());
             String hashedPassword = hashWithMD5(student.getPassword());
             
-            System.out.println("Original UserId: " + student.getUserId());
-            System.out.println("Hashed UserId: " + hashedUserId);
-            System.out.println("Original Password: " + student.getPassword());
-            System.out.println("Hashed Password: " + hashedPassword);
+            System.out.println("Hashed ID: " + hashedUserId);
+            System.out.println("Hashed pass: " + hashedPassword);
 
             ps.setString(1, hashedUserId);
             ps.setString(2, hashedPassword);
